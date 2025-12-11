@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to My Portfolio</title>
+  <style>
+    /* ===== General Styles ===== */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      background-color: #f5f5f5; /* light gray background */
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* ===== Header ===== */
+    header {
+      background-color: #4CAF50; /* soft green */
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      color: white;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #45a049;
+    }
+
+    /* ===== Sections ===== */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 40px auto;
+      border-radius: 10px;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #4CAF50;
+    }
+
+    /* ===== Home Section ===== */
+    #home {
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: #333;
+    }
+
+    #home h2 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    #home p {
+      font-size: 1.3rem;
+      max-width: 600px;
+    }
+
+    /* ===== About Me ===== */
+    #about img {
+      width: 200px;
+      border-radius: 50%;
+      display: block;
+      margin: 20px auto;
+      border: 4px solid #4CAF50;
+    }
+
+    #about p {
+      max-width: 700px;
+      margin: 20px auto;
+      text-align: center;
+      font-size: 1.1rem;
+      color: #555;
+    }
+
+    /* ===== Skills ===== */
+    #skills ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    #skills li {
+      background-color: #f1f1f1;
+      padding: 15px 25px;
+      border-radius: 10px;
+      font-weight: bold;
+      color: #4CAF50;
+      transition: transform 0.3s, background-color 0.3s, color 0.3s;
+    }
+
+    #skills li:hover {
+      transform: scale(1.05);
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    /* ===== Portfolio (Photo Gallery) ===== */
+    #portfolio .projects {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    #portfolio .projects img {
+      width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    #portfolio .projects img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== Contact ===== */
+    #contact form {
+      max-width: 600px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    #contact input, #contact textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+      width: 100%;
+    }
+
+    #contact button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+
+    #contact button:hover {
+      background-color: #45a049;
+      transform: scale(1.05);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #4CAF50;
+      color: white;
+      border-radius: 0 0 10px 10px;
+    }
+
+    /* ===== Responsive ===== */
+    @media(max-width: 768px){
+      #skills ul {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      #portfolio .projects {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      #portfolio .projects img {
+        width: 90%;
+      }
+
+      #home h2 {
+        font-size: 2.5rem;
+      }
+
+      #home p {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Mayean Pogoy</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About Me</a>
+      <a href="#skills">Skills</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to My Portfolio</h2>
+    <p>Hi! I’m Mayean Pogoy, a BS Information Systems student who loves technology, photography, and learning new skills.</p>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="https://scontent.fceb2-1.fna.fbcdn.net/v/t39.30808-6/470186039_1603473073598619_1364770271298601157_n.jpg?_nc_cat=108&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeF-kVlWlki371aDj992eCHsevyDMdUB4356_IMx1QHjfuudyDwitJ5werS7aHHvMojaNDy9XQRiuJmhGYrEFIsv&_nc_ohc=dPgkvmAtFaIQ7kNvwHsAhmk&_nc_oc=AdkQHGyceDdiIoTu6MAX-4SPp4py7ewz9VTuBbAujM-VknfmEOC5QdJOhYwZZNnhDn0&_nc_zt=23&_nc_ht=scontent.fceb2-1.fna&_nc_gid=xXzHrfzFAtTv0NZtNl_Ugw&oh=00_AflLb8Qns4FoFr-1zzAUX_fPy8ROR16XG8GbeJ6BAWMPyg&oe=69405E1A" alt="Profile Picture">
+    <p>I am a student who loves technology, photography, and learning new skills. This portfolio is created using PHP in one single file for simplicity and functionality.</p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Photography</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- Portfolio Section (Photos Only) -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="projects">
+      <img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/481074931_1653124105300182_5626368550192584300_n.jpg?_nc_cat=102&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeF-2a9wTVETd2t9bKr1bUsXjQPaWUiaEmKNA9pZSJoSYiKZ_GtklqeCagEDCsEU4XQoJvD5wFVt5WISD7kqj4LW&_nc_ohc=v2vKf2D-pgsQ7kNvwG6oEzj&_nc_oc=AdmdEc_h7kGtYVp7arHCbtngLzeSBPw538u3Hpqg_pk4_zQ64FN3mLckQaSNxh9dKf0&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=ZxwzdMGsk_beYUUMyBZzDg&oh=00_AfldsH4x8USj5UwFbpAlT0QxFRqsjBQMAwtzZQ7Mu2CQCw&oe=6940629E" alt="Photo 1">
+      <img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/480862430_1652661158679810_227156386570885382_n.jpg?_nc_cat=110&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeFew1hzxX3-mQnKlekmBE6j054XPLclOjjTnhc8tyU6OHFvm1ECLew-4V7bW21Ki3xx8Iu8aktxi1aym-y1Z66d&_nc_ohc=HZnAjeOIGjwQ7kNvwFpDtVB&_nc_oc=Adk-pa0GTWHc7LllVoLOPf6-pMqeHyJzgJGCy4vGsyPcP8Gt_hU8yNFwuCrTbx3_6ZU&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=KlhRpnHPh_NBwnFAzIHEzw&oh=00_AfkElVMqoGE4VggbnORitSfysSXIIb-FOiE-ZdZ1aHdV5w&oe=69407017" alt="Photo 2">
+      <img src="https://scontent.fceb6-3.fna.fbcdn.net/v/t39.30808-6/470239671_1602744897004770_9074384332043437192_n.jpg?_nc_cat=101&cb2=99be929b-a592a72f&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHHdmbrktLfTH_vgqw9LJRnpFGzY1qv0Y2kUbNjWq_RjQi_w-lqpqrn08pIXw-CjlYWUlysxndBQfqfNn-Pls_H&_nc_ohc=HPg-boRi_9MQ7kNvwFQ9pTP&_nc_oc=Adkqx6pvgl5ofuVrK4e-IoRmh1XkoZQgwoMGmIghAiK6ej5e4BQlTUWcbA1xySnwyKM&_nc_zt=23&_nc_ht=scontent.fceb6-3.fna&_nc_gid=N4W9oavc_IOYtZJasYeDHw&oh=00_AflKX9KvoS5oShy-PmAyqcR8n9tJTJdDIxChHKDypIL-JA&oe=69405655" alt="Photo 3">
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Mayean Pogoy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
